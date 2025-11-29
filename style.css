@@ -1,0 +1,334 @@
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+
+:root {
+  --bg: #f7f2ec; 
+  --text: #4b463e; 
+  --accent: #c9a66b; 
+  --white: #ffffff; 
+}
+
+body {
+  font-family: Arial, sans-serif; 
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+
+
+
+.navbar {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  padding: 15px 40px; 
+  background: var(--white);
+  position: sticky; 
+  top: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+.navbar .logo {
+  font-size: 24px; 
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.navbar nav a {
+  margin-left: 25px;
+  text-decoration: none; 
+  color: var(--text);
+  font-weight: 500;
+}
+
+.navbar nav a:hover {
+  color: var(--accent); 
+}
+
+
+
+
+.hero {
+  background: url("images/hero.jpg"); 
+  height: 70vh; 
+  background-size: cover; 
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 48px; 
+  color: var(--white);
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: var(--white);
+}
+
+
+
+
+.search-filter form {
+  display: flex;
+  gap: 10px; 
+  justify-content: center;
+  padding: 30px 10px;
+}
+
+.search-filter input,
+.search-filter select {
+  padding: 10px;
+  border: 1px solid #ccc; 
+  border-radius: 5px;
+}
+
+.search-filter button {
+  padding: 10px 20px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 5px;
+}
+
+
+
+
+.property-list {
+  padding: 40px;
+  text-align: center;
+}
+
+.property-grid {
+  margin-top: 20px;
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 20px; 
+}
+
+.property-card {
+  background: var(--white);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.property-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+
+
+.property-detail {
+  display: flex; 
+  padding: 40px;
+  gap: 30px;
+}
+
+.detail-img img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+
+
+.agents {
+  padding: 40px;
+  text-align: center;
+}
+
+.agent-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.agent-card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.agent-card img {
+  width: 100%;
+  border-radius: 100px; 
+}
+
+
+
+
+.why-us {
+  padding: 40px;
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.why-card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+
+
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.stat-box span {
+  font-size: 28px;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+
+
+
+.blogs {
+  padding: 40px;
+  text-align: center;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+
+
+.newsletter {
+  padding: 40px;
+  text-align: center;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.newsletter input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background: var(--accent);
+  color: white;
+}
+
+
+
+
+.contact {
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  margin: auto;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+
+
+footer {
+  background: var(--white);
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-links li {
+  list-style: none; 
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+
+
+
+@media (max-width: 768px) {
+  
+  .property-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .property-detail {
+    flex-direction: column; 
+  }
+}
+
+@media (max-width: 480px) {
+  /* making layout easy for phone */
+  .property-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .agent-grid {
+    flex-direction: column;
+  }
+}
